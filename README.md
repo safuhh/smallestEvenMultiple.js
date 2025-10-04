@@ -1,0 +1,1 @@
+# smallestEvenMultiple.js
